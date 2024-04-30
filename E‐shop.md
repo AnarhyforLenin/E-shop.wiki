@@ -9,4 +9,24 @@
 
 ## Навигация
 
-![Каталог товаров](https://static.wikia.nocookie.net/eshop-sovremennii-magazin-enegetikov/images/5/53/Изображение_2024-04-30_031032357.png/revision/latest/scale-to-width-down/96?cb=20240430001050&path-prefix=ru) > 
+![Каталог товаров](https://static.wikia.nocookie.net/eshop-sovremennii-magazin-enegetikov/images/5/53/Изображение_2024-04-30_031032357.png/revision/latest/scale-to-width-down/96?cb=20240430001050&path-prefix=ru) 
+
+![Каталог товаров](https://static.wikia.nocookie.net/eshop-sovremennii-magazin-enegetikov/images/5/53/Изображение_2024-04-30_031032357.png/revision/latest/scale-to-width-down/96?cb=20240430001050&path-prefix=ru)
+
+## Поддерживаемые платформы:
+* Android
+* IOS
+
+# Наши плюсы
+
+* Широкий ассортимент товаров
+* Возможность сортировки и быстрого поиска товаров
+* Удобная регистрация по электронной почте
+* Быстрая оплата товара и регистрация заказа
+* Уникальная система доставки ;)
+* Возможность стать продавцом
+
+## Заинтересовались? Тогда задавайте вопросы нам в [телеграмм](https://t.me/ti_volk)!
+
+Возможно, это маленькое начало большой энергетической любви или гениального бизнеса.
+
