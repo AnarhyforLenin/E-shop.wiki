@@ -9,9 +9,21 @@
 
 ## Навигация
 
-![Каталог товаров](https://static.wikia.nocookie.net/eshop-sovremennii-magazin-enegetikov/images/5/53/Изображение_2024-04-30_031032357.png/revision/latest/scale-to-width-down/96?cb=20240430001050&path-prefix=ru) 
+| ![image](https://github.com/AnarhyforLenin/E-shop/assets/91470101/51b6f86e-7443-4db2-9d78-e2131c637247) | 
+|:--:| 
+| *Каталог товаров* |
 
-![Каталог товаров](https://static.wikia.nocookie.net/eshop-sovremennii-magazin-enegetikov/images/5/53/Изображение_2024-04-30_031032357.png/revision/latest/scale-to-width-down/96?cb=20240430001050&path-prefix=ru)
+| ![image](https://github.com/AnarhyforLenin/E-shop/assets/91470101/bfb3850e-4b33-4b41-8635-6537dbd4270e) | 
+|:--:| 
+| *Страница регистрации* |
+
+| ![image](https://github.com/AnarhyforLenin/E-shop/assets/91470101/67480634-3d02-4f1f-b9ef-8311a6ca6ba7) | 
+|:--:| 
+| *Корзина товаров* |
+
+| ![image](https://github.com/AnarhyforLenin/E-shop/assets/91470101/08d897b3-9cf1-4575-be04-260a7eefea50) | 
+|:--:| 
+| *Страница добавления товара* |
 
 ## Поддерживаемые платформы:
 * Android
@@ -29,4 +41,6 @@
 ## Заинтересовались? Тогда задавайте вопросы нам в [телеграмм](https://t.me/ti_volk)!
 
 Возможно, это маленькое начало большой энергетической любви или гениального бизнеса.
+
+
 
